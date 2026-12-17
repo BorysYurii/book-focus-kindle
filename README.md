@@ -4,7 +4,7 @@
 
 Book Focus for Mac includes both shortcuts. They are small, work offline and are installed over USB only after approval. No separate download is needed. An existing compatible apps menu takes priority.
 
-**Only see books?** A standard Kindle cannot enable third-party apps from Settings. For automatic Wi-Fi sync without installing anything, follow the [standard Kindle instructions](SETUP.md#standard-kindle). A Kindle with library app support but no apps installed can use the [Start check](SETUP.md#check-app-support).
+**Only see books?** Plug in your Kindle. Book Focus [checks for app support](SETUP.md#standard-kindle) automatically. If you already have Library app support but no apps installed, you can use the [Start check](SETUP.md#check-app-support).
 
 ## How setup works
 

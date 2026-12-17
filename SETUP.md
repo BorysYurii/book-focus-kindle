@@ -1,26 +1,22 @@
-# Set up your Kindle with Book Focus
+# Set up Kindle tracker
 
-In Book Focus for Mac, click **Check my Kindle**. You can open **I only see books** right away, even with no cable connected.
+Choose **Check my Kindle** in Book Focus for Mac. Plug in one Kindle, unlock it and allow [USB file transfer](https://digprjsurvey.amazon.com/csad/help/node/TCUBEdEkbIhK07ysFu). Book Focus checks automatically and adds nothing without approval.
 
-To check tracker support, plug in one Kindle, unlock it and allow [USB file transfer](https://digprjsurvey.amazon.com/csad/help/node/TCUBEdEkbIhK07ysFu). Book Focus checks automatically. Nothing is installed during the check.
+If Book Focus finds a compatible apps menu, it goes straight to [Install the tracker](#install-the-tracker) and uses that menu.
 
 ## Standard Kindle
 
-If you only see books and have never set up extra apps, there is no switch to enable them on a stock Kindle. [Identify your Kindle](https://digprjsurvey.amazon.com/csad/help/node/Tnx3eeuXDtZL0Q91ms) or [read about Kindle app support](https://www.amazonforum.com/s/question/0D54P00007LdmwISAR/how-do-i-get-apps-for-my-kindle-paperwhite-i-can-not-find-the-app-store?language=en_US).
+**App support not detected** means Book Focus couldn’t find a way to open the tracker. Standard Kindle software has [no setting for installing third-party apps](https://www.amazonforum.com/s/question/0D54P00007LdmwISAR/how-do-i-get-apps-for-my-kindle-paperwhite-i-can-not-find-the-app-store?language=en_US). A shortcut or firmware update can’t turn that on.
 
-1. If connected by USB, eject and unplug your Kindle. Then [connect to Wi-Fi](https://digprjsurvey.amazon.com/csad/help/node/GAADJVAW6HVAFYET).
-2. Open **Settings → Device Options → Sync** and make sure it’s on. [Amazon sync help](https://digprjsurvey.amazon.com/csad/help/node/GGFEXXS8Z7DPJSTN)
-3. In the Mac guide, click **I only see books**. Choose **Allow Amazon sync**, then sign in with the same Amazon account and click **Connect library**.
-
-Keep Book Focus open on an awake Mac. This beta checks Amazon books every 15 minutes. It can import titles, authors and available reading percentages. For saved pages and total reading time when available, choose USB sync instead. Neither method records individual reading sessions.
+The Mac shows the model and firmware when available. Choose **Help** for your [Kindle guide](https://digprjsurvey.amazon.com/csad/help/node/G7N7RPHV2SW8CKBW). If something is missing, **Details** lets you enter it from [Settings → Device Options → Device Info](https://digprjsurvey.amazon.com/csad/help/node/Tnx3eeuXDtZL0Q91ms). You don’t need to share a serial number.
 
 ## Check app support
 
-Use this check only if your Kindle already supports opening apps from its library. If Book Focus finds an existing apps menu or an app, skip to [Install the tracker](#install-the-tracker).
+Only use this if your Kindle already runs Library apps and Book Focus didn’t find one.
 
-1. In the Mac guide, choose **I only see books → Apps enabled → Add Book Focus Start**. The Mac copies and verifies one shortcut. No books or account data are sent.
-2. Eject and unplug. In your Kindle library, open **Book Focus Start** once. It may close without showing a message.
-3. Reconnect and allow file transfer. Book Focus checks automatically. If the shortcut never appears or won’t open, use the [standard Kindle instructions](#standard-kindle). Copying it cannot turn on app support.
+1. Choose **My Kindle already runs apps → Add Book Focus Start**. The Mac copies and verifies one shortcut.
+2. Eject and unplug. Tap **Book Focus Start** in Library. It may close without a message.
+3. Reconnect by USB. Book Focus checks if the shortcut ran and opens the installation screen if it did.
 
 ## Install the tracker
 
