@@ -1,12 +1,14 @@
 # Set up your Kindle with Book Focus
 
-Choose **Kindle tracker → Check Kindle over USB** on your Mac. Plug in one Kindle, unlock it and allow [USB file transfer](https://digprjsurvey.amazon.com/csad/help/node/TCUBEdEkbIhK07ysFu). Book Focus checks automatically. Nothing is installed during the check.
+In Book Focus for Mac, click **Check my Kindle**. You can open **I only see books** right away, even with no cable connected.
+
+To check tracker support, plug in one Kindle, unlock it and allow [USB file transfer](https://digprjsurvey.amazon.com/csad/help/node/TCUBEdEkbIhK07ysFu). Book Focus checks automatically. Nothing is installed during the check.
 
 ## Standard Kindle
 
 If you only see books and have never set up extra apps, there is no switch to enable them on a stock Kindle. [Identify your Kindle](https://digprjsurvey.amazon.com/csad/help/node/Tnx3eeuXDtZL0Q91ms) or [read about Kindle app support](https://www.amazonforum.com/s/question/0D54P00007LdmwISAR/how-do-i-get-apps-for-my-kindle-paperwhite-i-can-not-find-the-app-store?language=en_US).
 
-1. Eject your Kindle if it appears in Finder. Unplug it and [connect to Wi-Fi](https://digprjsurvey.amazon.com/csad/help/node/GAADJVAW6HVAFYET).
+1. If connected by USB, eject and unplug your Kindle. Then [connect to Wi-Fi](https://digprjsurvey.amazon.com/csad/help/node/GAADJVAW6HVAFYET).
 2. Open **Settings → Device Options → Sync** and make sure it’s on. [Amazon sync help](https://digprjsurvey.amazon.com/csad/help/node/GGFEXXS8Z7DPJSTN)
 3. In the Mac guide, click **I only see books**. Choose **Allow Amazon sync**, then sign in with the same Amazon account and click **Connect library**.
 
