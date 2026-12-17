@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/documents/
+!/documents/Book Focus Start.sh
+!/documents/Book Focus Stop.sh
+!/tests/
+!/tests/check.sh
